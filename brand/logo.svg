@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="TipLoop logo">
+<rect width="1024" height="1024" rx="230" fill="#0B1020"/>
+<path d="M832.1,455.6 A325,325 0 1 1 623.2,206.6" fill="none" stroke="#FF6B4A" stroke-width="72" stroke-linecap="round"/>
+<polygon points="657.4,112.6 726.5,244.2 589.0,300.6" fill="#FF6B4A"/>
+<polyline points="400,400 520,512 400,624" fill="none" stroke="#3DDC97" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="560" y1="640" x2="680" y2="640" stroke="#3DDC97" stroke-width="60" stroke-linecap="round"/>
+</svg>
